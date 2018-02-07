@@ -23,7 +23,8 @@ Almost everything in the editor can be customized by editing the config.json fil
 [Read more about customizing Just 50 words](https://github.com/gunjankarun/just50words/wiki/Customizing-Just-50-Words)
 
 # Planned Features
-a wiki age with a list of planned features
+What you see here is part of the long journey that I have planned for Just 50 words. Most of these are doable, I just need more time to build them. Some of them are wishful thinking, but they are here anyway.
+[Click here to read more about the planned features](https://github.com/gunjankarun/just50words/wiki/Planned-features-of-Just-50-words)
 
 # How to ask for help
 - Check out the videos tutorials at `Coming Soon`
