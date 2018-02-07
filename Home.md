@@ -16,22 +16,7 @@ It features:
 I have been using this app for the past month or so to write an article everyday. And it works.
 I have never created so much content in such a short time, in my life and I believe that this editor played a very important role in it.
 
-1. The committment is to write just 50 words. 
-That is all this editor is about. Just 50 words, everyday. That takes less than 5 minutes if you type at 10 words per minutes. (Of course you can change 50 to any other number as soon as you get comfortable with it.)
-
-2. You can use the built-in timer to set writing sessions and use Pomodoro technique for focused writing
-
-3. Use the Write or Nuke feature to force yourself to complete atleast 50 words
-
-4. You don't have to worry about losing data. J50W saves as you type.
-
-5. Manage all your articles at one place. Everything that you write is available within JWT. So you can continue where you left off yesterday.
-
-6. You focus on just writing
-The built in editor is deceptively simple to use. Although you will not find anything to add fancy formatting, you will see that it is smart enough to automatically prepend your bullets, your numbers and so on. If you are familiar with MarkDown syntax, you can use that to format your text.
-
-# Features
-A wiki page with a list of features
+[Read more about the features and benefits of using Just 50 words](https://github.com/gunjankarun/just50words/wiki/Features-and-benefits-of-Just-50-Words)
 
 # Customizing the features
 Almost everything in the editor can be customized by editing the config.json file.  
