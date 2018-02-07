@@ -34,7 +34,8 @@ The built in editor is deceptively simple to use. Although you will not find any
 A wiki page with a list of features
 
 # Customizing the features
-a wiki page with the list of customizable options
+Almost everything in the editor can be customized by editing the config.json file.  
+[Read more about customizing Just 50 words](https://github.com/gunjankarun/just50words/wiki/Customizing-Just-50-Words)
 
 # Planned Features
 a wiki age with a list of planned features
