@@ -12,6 +12,11 @@ It features:
 # Watch Just 50 Words in Action
 (Links to videos of Just 50 Words... coming soon)
 
+# Downloads
+* [Download for Mac](https://github.com/gunjankarun/just50words/releases/download/v0.1.0-alpha/Just.50.Words-0.1.0.dmg)
+* Download for Windows (Coming soon)
+* Download for Ubuntu (Coming soon)
+
 # What are the benefits
 I have been using this app for the past month or so to write an article everyday. And it works.
 I have never created so much content in such a short time, in my life and I believe that this editor played a very important role in it.
