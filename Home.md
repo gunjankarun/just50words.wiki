@@ -69,7 +69,7 @@ If this app helps you in your work, consider donating a small amount.This helps 
 
 # About Gunjan Karun
 - [ LinkedIn ](https://www.linkedin.com/in/gunjankarun/)
-- [ My articles on Medium ](https://medium.com/@gunjankarun)
+<!-- - [ My articles on Medium ](https://medium.com/@gunjankarun) -->
 - [ Instagram ](https://www.instagram.com/gunjankarun/)
 - [ Twitter ](https://twitter.com/gunjankarun)
 - [ Facebook ](https://www.facebook.com/gunjankarun)
