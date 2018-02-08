@@ -56,7 +56,7 @@ What you see here is part of the long journey that I have planned for "Just 50 W
 - Email me at gunjan@kalptaru.in
 
 # How to help
-- You can [donate using Paypal](https://www.paypal.me/quadralyst)
+- You can [securely donate using Paypal](https://www.paypal.me/quadralyst)
 If this app helps you in your work, consider donating a small amount.This helps pay the bills for me and my kids and gives me time and **lots of motivation** to work on this app.
 
 - If you know Javascript and are familiar with Angular2 and Electron then you can review the code, suggest changes, fix bugs or add new features. Just download or clone the source code from https://github.com/gunjankarun/just50words and do whatever you want.
@@ -66,3 +66,10 @@ If this app helps you in your work, consider donating a small amount.This helps 
 - If you write articles or have a blog or are active on social media, then a review of this app will help me a lot. I would love to discuss any specific detail i.e. the technology involved, philosophy etc.
 
 - Hire me. If you have a project that uses Blockchain, AI, Machine Learning, Electron, NodeJS, Ionic for mobile etc, I can help. 
+
+# About Gunjan Karun
+- [ LinkedIn ](https://www.linkedin.com/in/gunjankarun/)
+- [ My articles on Medium ](https://medium.com/@gunjankarun)
+- [ Instagram ](https://www.instagram.com/gunjankarun/)
+- [ Twitter ](https://twitter.com/gunjankarun)
+- [ Facebook ](https://www.facebook.com/gunjankarun)
