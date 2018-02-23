@@ -1,8 +1,8 @@
 Here are some of the features that I plan to build. Most of these are doable, I just need more time to build them. Some of them are wishful thinking, but they are here anyway.  
 If you think you can help me with any of these features, feel free to get in touch with me.
 
-- [x] Headline or writing prompt suggestion based on my keyword to kickstart the planning and writing process  
-**DONE in version 0.5.0** 
+- [x] <strike>Headline or writing prompt suggestion based on my keyword to kickstart the planning and writing process </strike>  
+**[implemented in version 0.5.0]** 
 - [ ] UI for configuration. Right now it has to be done by editing the config.json file and restarting the app
 - [ ] Streaks: A visual overview of the writing streak of number of continuous days when I wrote more than the target number of words
 - [ ] Tags: Creating and filtering by tags
