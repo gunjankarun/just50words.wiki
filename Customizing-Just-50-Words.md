@@ -1,5 +1,7 @@
 # Customizing Just 50 Words to make it work for you
 
+_**NOTE: the following information is not relevant anymore. Now all these changes can be done using the config screen. You can still read along to check how the config is saved in json file and what each item of the json mean.**_
+
 Almost everything in the editor can be customized by editing the config.json file.
 
 WARNING: The config.json file has to be a valid JSON. So you are editing this file, you will have to ensure that there are no errors in the JSON. In a future version I will create a UI to manage config settings so this will not be an issue in future versions.   
