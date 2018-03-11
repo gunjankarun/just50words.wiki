@@ -2,10 +2,8 @@ Here are some of the features that I plan to build. Most of these are doable, I 
 If you think you can help me with any of these features, feel free to get in touch with me.
 
 **Done**
-- [x] <strike>Headline or writing prompt suggestion based on my keyword to kickstart the planning and writing process </strike>  
-**[implemented in version 0.5.0]** 
-- [x] <strike>UI for configuration. Right now it has to be done by editing the config.json file and restarting the app</strike>  
-**[implemented in version 1.0.0]** 
+- [x] <strike>Headline or writing prompt suggestion based on my keyword to kickstart the planning and writing process </strike>  **[v 0.5.0]** 
+- [x] <strike>UI for configuration. Right now it has to be done by editing the config.json file and restarting the app</strike>  **[v 1.0.0]** 
 
 ---
 **Pending**
