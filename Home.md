@@ -1,5 +1,7 @@
 **Just 50 words is a simple text editor designed to help lazy writers, like me, build a habit of writing.**  
-   
+
+[For latest updates visit website at https://just50words.com](https://just50words.com)  
+
 It features:  
 
 - A smart editor that automatically saves as you write and has other nifty features that saves you time as you write.
@@ -9,19 +11,23 @@ It features:
 - Almost everything can be configured
 - and a UI designed for the rest of us.
 
-[[https://github.com/gunjankarun/just50words/blob/master/docs/images/screen-main-window.PNG|alt=app screenshot]]
+[[http://just50words.com/images/screen-main-window.png|alt=app screenshot]]
 
-<!-- # Watch "Just 50 Words" in Action
-1. Introduction and basic operations
+# Watch "Just 50 Words" in Action
+1. [Video: Quick Introduction to Just 50 Words](https://www.youtube.com/watch?v=pbedGDCMulY)
+<!-- 
 2. Changing the settings
 3. Using the target word count feature
 4. Using the timer feature
 5. Using the Write or Nuke Feature -->
 
 # Downloads
+Just 50 Words is available for download for 
+* [Mac](https://github.com/gunjankarun/just50words/releases/download/1.0.0/Just.50.Words-1.0.0.dmg) 
+* [Windows](https://github.com/gunjankarun/just50words/releases/download/1.0.0/Just.50.Words-1.0.0.msi) 
+* [Ubuntu](https://github.com/gunjankarun/just50words/releases/download/1.0.0/just50words_1.0.0.deb)
+
 * [Download for Mac](https://github.com/gunjankarun/just50words/releases/download/v0.1.0-alpha/Just.50.Words-0.1.0.dmg)
-* Download for Windows (Coming soon)
-* Download for Ubuntu (Coming soon)
 
 # Why should I use this editor
 I have been using this app for the past month or so to write something everyday. And it works.
@@ -68,8 +74,7 @@ If this app helps you in your work, consider donating a small amount.This helps 
 - Hire me. If you have a project that uses Blockchain, AI, Machine Learning, Electron, NodeJS, Ionic for mobile etc, I can help. 
 
 # About Gunjan Karun
-- [ LinkedIn ](https://www.linkedin.com/in/gunjankarun/)
-<!-- - [ My articles on Medium ](https://medium.com/@gunjankarun) -->
+- [ LinkedIn ](https://www.linkedin.com/in/gunjankarun/)<!-- - [ My articles on Medium ](https://medium.com/@gunjankarun) -->
 - [ Instagram ](https://www.instagram.com/gunjankarun/)
 - [ Twitter ](https://twitter.com/gunjankarun)
 - [ Facebook ](https://www.facebook.com/gunjankarun)
