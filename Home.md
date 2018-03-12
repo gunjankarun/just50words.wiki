@@ -23,9 +23,9 @@ It features:
 
 # Downloads
 Just 50 Words is available for download for 
-* [Mac](https://github.com/gunjankarun/just50words/releases/download/1.0.0/Just.50.Words-1.0.0.dmg) 
-* [Windows](https://github.com/gunjankarun/just50words/releases/download/1.0.0/Just.50.Words-1.0.0.msi) 
-* [Ubuntu](https://github.com/gunjankarun/just50words/releases/download/1.0.0/just50words_1.0.0.deb)
+* [Mac](https://github.com/gunjankarun/just50words/releases/download/1.1.0/just50words.dmg) 
+* [Windows](https://github.com/gunjankarun/just50words/releases/download/1.1.0/just50words.msi) 
+* [Ubuntu](https://github.com/gunjankarun/just50words/releases/download/1.1.0/just50words.deb)
 
 * [Download for Mac](https://github.com/gunjankarun/just50words/releases/download/v0.1.0-alpha/Just.50.Words-0.1.0.dmg)
 
