@@ -27,8 +27,6 @@ Just 50 Words is available for download for
 * [Windows](https://github.com/gunjankarun/just50words/releases/download/1.1.0/just50words.msi) 
 * [Ubuntu](https://github.com/gunjankarun/just50words/releases/download/1.1.0/just50words.deb)
 
-* [Download for Mac](https://github.com/gunjankarun/just50words/releases/download/v0.1.0-alpha/Just.50.Words-0.1.0.dmg)
-
 # Why should I use this editor
 I have been using this app for the past month or so to write something everyday. And it works.
 I have never created so much content in such a short time, in my life and I believe that this editor played a very important role in it. Since I know how lazy I am, I tried to implement features that takes that into account.  
