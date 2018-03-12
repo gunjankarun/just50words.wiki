@@ -11,7 +11,7 @@ It features:
 - Almost everything can be configured
 - and a UI designed for the rest of us.
 
-[[http://just50words.com/images/screen-main-window.png|alt=app screenshot]]
+[[https://just50words.com/images/screen-main-window.png|alt=app screenshot]]
 
 # Watch "Just 50 Words" in Action
 1. [Video: Quick Introduction to Just 50 Words](https://www.youtube.com/watch?v=pbedGDCMulY)
