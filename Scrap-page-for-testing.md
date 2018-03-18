@@ -1,1 +1,0 @@
-http://share2social.com/
